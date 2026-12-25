@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美大片在线_高清电影在线观看_欧美热门影片推荐</title>
+<meta name="description" content="欧美大片在线提供高清欧美电影在线观看与热门影片推荐，涵盖动作、科幻、悬疑、剧情等类型，片单每周更新，支持分类筛选与快速检索。">
+<meta name="keywords" content="欧美大片在线,高清电影在线观看,欧美热门影片">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="欧美大片在线_高清电影在线观看_欧美热门影片推荐">
+<meta property="og:description" content="高清欧美电影在线观看与热门影片推荐，动作、科幻、悬疑、剧情分类片单一站畅览。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --brand-3:#7fb6d9;
+  --accent:#e0a34a;
+  --ink:#16212b;
+  --ink-2:#3b4b59;
+  --muted:#6c7d8c;
+  --line:#d7e2ea;
+  --bg:#f4f8fb;
+  --bg-2:#e9f1f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(20,50,80,.08);
+  --shadow-lg:0 14px 38px rgba(20,50,80,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1rem + .4vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(140deg,#153a5c,#1f4e79 45%,#2a6fa4);
+  color:#fff;
+  box-shadow:0 4px 18px rgba(15,40,65,.25);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:66px}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:#fff;display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,163,74,.25)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  color:#e8f2fa;padding:.5rem .78rem;border-radius:8px;font-size:.95rem;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.16);color:#fff;text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(255,255,255,.14);color:#fff;
+  border:1px solid rgba(255,255,255,.35);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.26)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(13,32,52,.92),rgba(26,71,110,.82) 55%,rgba(20,60,95,.72));
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=60");
+  background-size:cover;background-position:center;
+  opacity:.32;z-index:0;
+}
+.hero .wrap{position:relative;z-index:1;padding-top:clamp(48px,7vw,84px);padding-bottom:clamp(40px,6vw,72px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.4vw,2.9rem);margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,.95rem + .3vw,1.12rem);color:#dcebf7;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:10px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#231604;box-shadow:0 8px 20px rgba(224,163,74,.35)}
+.btn-primary:hover{background:#efb95f}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.22)}
+.fact-num{display:block;font-size:1.45rem;font-weight:800;color:#ffd591}
+.fact-label{font-size:.85rem;color:#c6dcec}
+
+/* ===== Section basics ===== */
+section{padding:clamp(38px,6vw,68px) 0}
+.sec-head{max-width:46em;margin-bottom:1.6rem}
+.sec-kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+.sec-desc{color:var(--ink-2)}
+.alt{background:var(--bg-2)}
+
+/* ===== Stats band ===== */
+.stats-band{background:#153a5c;color:#eaf3fa;padding:clamp(28px,4vw,44px) 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats-grid strong{display:block;font-size:clamp(1.4rem,1.1rem + 1vw,2rem);color:#ffd591}
+.stats-grid span{font-size:.88rem;color:#b9d2e4}
+
+/* ===== Filter ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,127,184,.18)}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem;min-height:1.4em}
+
+/* ===== Grid & Cards ===== */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dbe7f0}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tag{display:inline-block;align-self:flex-start;font-size:.75rem;padding:.15rem .55rem;border-radius:6px;background:var(--bg-2);color:var(--brand);font-weight:600}
+.meta-row{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.75rem;font-size:.84rem;color:var(--muted);flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:8px;padding:.28rem .6rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn[data-active="true"]{background:var(--accent);border-color:var(--accent);color:#231604;font-weight:600}
+
+/* ===== Article blocks ===== */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:10px;padding:1.1rem 1.2rem;transition:box-shadow .25s,border-left-color .25s;
+}
+.article:hover{box-shadow:var(--shadow);border-left-color:var(--accent)}
+.article h3{margin:0 0 .35rem;font-size:1.05rem}
+.article time{font-size:.82rem;color:var(--muted);display:block;margin-bottom:.4rem}
+.article p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.2rem 1.1rem;
+  margin-bottom:.75rem;transition:box-shadow .25s;
+}
+.faq details[open]{box-shadow:var(--shadow);border-color:var(--brand-3)}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq details[open] summary::after{content:"－"}
+.faq details p{font-size:.92rem;color:var(--ink-2);padding-bottom:.9rem;margin:0}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(120deg,#1f4e79,#2f7fb8);
+  color:#fff;border-radius:var(--radius);padding:clamp(26px,4vw,44px);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .3rem;color:#fff}
+.cta-band p{margin:0;color:#d9ebf8;max-width:48em}
+
+/* ===== Footer ===== */
+.site-footer{background:#12293e;color:#b9cddc;padding:clamp(34px,5vw,56px) 0 22px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;margin-bottom:1.8rem}
+.site-footer h4{color:#eaf3fa;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#b9cddc}
+.site-footer a:hover{color:#ffd591}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8fa9bd}
+
+/* ===== Toast & Back to top ===== */
+.toast{
+  position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);
+  background:#12293e;color:#fff;padding:.65rem 1.15rem;border-radius:10px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s,background .2s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:1.4rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#1b4771;padding:.5rem .8rem .9rem;gap:.15rem;
+    box-shadow:0 12px 26px rgba(10,30,50,.35);
+    max-height:0;overflow:hidden;opacity:0;transition:max-height .3s ease,opacity .25s, padding .25s;
+  }
+  .nav.open{max-height:340px;opacity:1}
+  .nav a{padding:.65rem .6rem;border-radius:8px}
+  .header-inner{min-height:60px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .hero-facts{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr}
+  .filter-bar input[type=search]{flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>欧美大片在线</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <a href="#featured">热门片单</a>
+      <a href="#catalog">分类检索</a>
+      <a href="#news">影讯速递</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1 id="hero-title">欧美大片在线，随时开启一场高清电影之夜</h1>
+          <p class="lead">从硬核动作到太空科幻，从悬疑反转再到真实改编，欧美大片在线为你整理每周更新的高清片单与深度短评，用一份可靠的清单，替你省下在茫茫片库里翻找的时间。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#featured">查看本周热门片单</a>
+            <a class="btn btn-ghost" href="#catalog">按类型筛选影片</a>
+          </div>
+          <div class="hero-facts">
+            <div><span class="fact-num">1,200+</span><span class="fact-label">精选欧美影片条目</span></div>
+            <div><span class="fact-num">12</span><span class="fact-label">覆盖主流电影类型</span></div>
+            <div><span class="fact-num">每周</span><span class="fact-label">片单与短评更新</span></div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=60" alt="影院放映厅中观众正在观看欧美大片在线电影的银幕画面" loading="lazy" width="900" height="600" style="border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats band -->
+  <section class="stats-band" aria-label="平台数据概览">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div><strong>2016</strong><span>欧美大片在线栏目起点</span></div>
+        <div><strong>98%</strong><span>条目附有高清封面与简介</span></div>
+        <div><strong>4K / HDR</strong><span>重点片源画质标注</span></div>
+        <div><strong>24h</strong><span>热门榜单每日刷新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured movies -->
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Weekly Picks</span>
+        <h2 id="featured-title">本周欧美大片在线热门片单</h2>
+        <p class="sec-desc">下面六部影片是本周热度最高的代表。每一部都附上类型标签、一句话看点与年份信息，方便你在搜索之前先做一轮快速判断。点赞与收藏按钮为本地演示状态，用于记录你自己的观影清单。</p>
+      </div>
+      <div class="grid grid-3" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <!-- Catalog with filter -->
+  <section id="catalog" class="alt" aria-labelledby="catalog-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Catalog</span>
+        <h2 id="catalog-title">按类型与关键词检索影片</h2>
+        <p class="sec-desc">输入片名、导演或标签关键词，或者点击下面的类型按钮，即可即时过滤下方片库。筛选在浏览器本地完成，输入变化会立刻反馈结果数量。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="movieSearch" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+        <input id="movieSearch" type="search" placeholder="搜索片名、导演或类型，例如：科幻、诺兰、星际" autocomplete="off">
+        <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="动作" aria-pressed="false">动作</button>
+        <button class="chip" type="button" data-tag="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" type="button" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" type="button" data-tag="动画" aria-pressed="false">动画</button>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部影片条目。</p>
+
+      <div class="grid grid-3" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">News</span>
+        <h2 id="news-title">欧美大片在线影讯速递</h2>
+        <p class="sec-desc">汇总近期值得留意的档期变动、片场消息与口碑走向，帮助你在挑选影片时多一点判断依据。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <time datetime="2026-12-22">2026年12月22日</time>
+          <h3>年末档期竞争加剧，多部欧美大片在线热度攀升</h3>
+          <p>随着年末档集中释出，多部大制作进入热度榜前列。业内观察认为，动作与科幻类影片在这个时段更容易聚集话题，而家庭向动画则更多承接节假日观影需求。对于习惯在周末集中补片的观众来说，提前按类型建立片单比临时翻找更省时间。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>悬疑片口碑走高，短评集中在反转设计</h3>
+          <p>近期几部中小成本悬疑作品在观众讨论中获得不错评价。观众关注点从特效转向剧本结构，尤其是前半段的伏笔铺设与结尾回收是否成立。欧美大片在线的片单编辑建议，挑选悬疑类影片时可以先看类型标签与年份，再结合一句话看点快速筛选。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-12-12">2026年12月12日</time>
+          <h3>4K修复版持续上新，经典影片迎来二次观看</h3>
+          <p>不少二十年前的动作与科幻经典推出了数字修复版本，画质与音轨同步提升。对老片感兴趣的观众，可以在分类检索中选择对应类型，再按年份顺序浏览，往往会发现一些被低估的中等体量作品。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-12-05">2026年12月5日</time>
+          <h3>导演专题成为检索新习惯，作者风格片单更受关注</h3>
+          <p>越来越多观众在检索时直接输入导演名字。围绕导演建立的连续观看计划，能帮助观众理解同一创作者在题材与镜头语言上的变化。我们在分类检索中保留了导演关键词，方便按人名查看相关条目。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide (content rich) -->
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Guide</span>
+        <h2 id="guide-title">如何更高效地选择一部欧美大片在线观看</h2>
+        <p class="sec-desc">选片其实是一门减法：先确定情绪，再缩小类型，最后在有限的候选中做决定。下面三个角度是实践中最常用也最有效的。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=60" alt="观众在笔记本电脑前浏览欧美大片在线影片列表的界面" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <span class="tag">选片思路</span>
+            <h3>先定情绪，再看类型</h3>
+            <p>想放松就看动作与喜剧节奏，想动脑就选悬疑与剧情，需要陪伴与沉浸感则优先科幻。欧美大片在线把类型标签放在卡片最上方，正是为了让这一步判断在几秒内完成，而不必逐条读简介。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=60" alt="家庭客厅中通过大屏设备观看欧美大片在线影片的场景" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <span class="tag">观看环境</span>
+            <h3>片长与时段要匹配</h3>
+            <p>两小时以上的史诗片更适合安排在完整的晚间时段，短于百分十分钟的悬疑小品则适合工作日的碎片时间。先确认自己今天有多少可支配时间，再从片单里挑片，能显著降低弃片率。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=60" alt="电影放映机与胶片象征着欧美经典电影的收藏与回顾" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <span class="tag">经典回看</span>
+            <h3>老片值得按年代成组观看</h3>
+            <p>把同一时期的作品连着看，往往比单片观看更能体会工业水平与观众审美的变化。动作片的实拍调度、科幻片的模型特效、剧情片的胶片质感，都会在年代对照中呈现得更清楚。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=60" alt="电影票根与爆米花，代表轻松的家庭观影时光" loading="lazy" width="900" height="506">
+          </div>
+          <div class="card-body">
+            <span class="tag">家庭共看</span>
+            <h3>共看时优先选择共同类型</h3>
+            <p>多人共同观看时，动画与轻喜剧是稳妥的起点，再看是否接受中长片长。我们的动画分类整理了适合全年龄观看的条目，避免出现剧情理解门槛过高的情况，让客厅里的每个人都看得下去。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于欧美大片在线的常见问题</h2>
+        <p class="sec-desc">以下回答覆盖了选片、检索与清单管理中最常被问到的几个问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>片单多久更新一次？</summary>
+          <p>热门片单与影讯速递按周更新，重点片源会随档期变化调整排序。你也可以随时通过分类检索查看全部条目，检索结果不依赖分页，输入即过滤。</p>
+        </details>
+        <details>
+          <summary>搜索框支持哪些关键词？</summary>
+          <p>支持片名、导演名与类型标签的中英文关键词，例如输入“科幻”“悬疑”或导演姓氏即可匹配对应条目。若输入内容暂无结果，页面会提示当前无匹配影片，可清空关键词后重新筛选。</p>
+        </details>
+        <details>
+          <summary>点赞与收藏状态会保存吗？</summary>
+          <p>点赞数与收藏状态属于页面内的交互演示，刷新页面后会恢复初始状态。它们的实际用途是帮助你在一次浏览中标记想看的影片，并直观看到自己的操作反馈。</p>
+        </details>
+        <details>
+          <summary>如何快速建立自己的观影清单？</summary>
+          <p>建议在浏览卡片时直接点击收藏按钮，随后回到同一页面复查已标记的条目。对于有意连续观看的导演作品，可以借助搜索框输入导演名，把结果按喜好顺序记录在本地笔记中。</p>
+        </details>
+        <details>
+          <summary>为什么部分影片标注了4K或HDR？</summary>
+          <p>这些标注用于提示该条目存在高规格画质版本，便于对显示设备有要求的观众快速识别。选择时仍需结合自己的屏幕与网络条件，避免因为片源规格过高而影响流畅度。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="加入观影清单">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把下一部想看的影片留在清单里</h2>
+          <p>在热门片单中点击收藏，即可在同一页面形成个人的待看列表。现在就从上面的片单挑一部，开始你的高清电影之夜。</p>
+        </div>
+        <a class="btn btn-primary" href="#featured">返回热门片单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>欧美大片在线</h4>
+        <p>专注欧美电影条目整理与片单推荐，涵盖动作、科幻、悬疑、剧情、动画等主流类型，每周更新热门内容与影讯速递。<br>品牌名称：欧美大片在线 · 品牌定位：高清欧美电影与热门影片推荐。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#featured">热门片单</a></li>
+          <li><a href="#catalog">分类检索</a></li>
+          <li><a href="#news">影讯速递</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#catalog">动作电影</a></li>
+          <li><a href="#catalog">科幻电影</a></li>
+          <li><a href="#catalog">悬疑电影</a></li>
+          <li><a href="#catalog">剧情影片</a></li>
+          <li><a href="#catalog">动画影片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>分类检索支持关键词即时过滤</li>
+          <li>推荐先定情绪再挑类型</li>
+          <li>收藏结果仅在当前页面内有效</li>
+          <li>页面数据展示日期：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧美大片在线 · 高清电影在线观看与热门影片推荐</span>
+      <span>本站内容为条目整理与观影参考，不提供影片下载。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  var featured = [
+    {title:"星际远征", genre:"科幻", year:"2026", director:"艾略特", tag:"科幻", desc:"宇航团队跨越虫洞寻找可居住星球，硬核设定搭配克制的情感表达。", img:"https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=60", alt:"欧美大片在线科幻电影星际远征的深空星云海报画面"},
+    {title:"暗巷追猎", genre:"动作", year:"2025", director:"罗德里", tag:"动作", desc:"城市夜间的单向追踪叙事，实拍动作场面密集，节奏毫不松垮。", img:"https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60", alt:"欧美大片在线动作电影暗巷追猎的夜间城市街道剧照"},
+    {title:"第七个誓言", genre:"悬疑", year:"2026", director:"克劳迪", tag:"悬疑", desc:"一桩旧案在二十年后重启，七份证词彼此矛盾，结尾回收所有伏笔。", img:"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60", alt:"欧美大片在线悬疑电影第七个誓言的阴郁氛围场景"},
+    {title:"海岸线上的信", genre:"剧情", year:"2025", director:"安娜贝", tag:"剧情", desc:"小镇邮差与陌生来信构成的双线叙事，温柔克制，回味悠长。", img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60", alt:"欧美大片在线剧情电影海岸线上的信的海岸风景画面"},
+    {title:"机械之心", genre:"动画", year:"2026", director:"卢卡", tag:"动画", desc:"手工绘制的机械城市里，一台旧机器人寻找失落童心，适合全家共看。", img:"https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=60", alt:"欧美大片在线动画电影机械之心的手工绘制风格画面"},
+    {title:"逆风航线", genre:"动作", year:"2024", director:"托马斯", tag:"动作", desc:"高空救援题材，实景拍摄的机舱内外调度为影片加分不少。", img:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=60", alt:"欧美大片在线动作电影逆风航线的高空云层俯瞰画面"}
+  ];
+
+  var catalog = [
+    {title:"星际远征", genre:"科幻", year:"2026", director:"艾略特", desc:"深空探索与家庭牵绊并行的科幻新作。"},
+    {title:"暗巷追猎", genre:"动作", year:"2025", director:"罗德里", desc:"夜间单向追踪，实拍动作密集。"},
+    {title:"第七个誓言", genre:"悬疑", year:"2026", director:"克劳迪", desc:"旧案重启，证词互相矛盾。"},
+    {title:"海岸线上的信", genre:"剧情", year:"2025", director:"安娜贝", desc:"双线叙事的小镇温柔故事。"},
+    {title:"机械之心", genre:"动画", year:"2026", director:"卢卡", desc:"手工绘制风格的机械城市冒险。"},
+    {title:"逆风航线", genre:"动作", year:"2024", director:"托马斯", desc:"高空救援题材，实景拍摄。"},
+    {title:"静默协议", genre:"悬疑", year:"2025", director:"马尔科", desc:"密室谈判困局，台词博弈张力十足。"},
+    {title:"北纬四十度", genre:"剧情", year:"2024", director:"伊莲娜", desc:"公路与家庭关系的写实作品。"},
+    {title:"零点脉冲", genre:"科幻", year:"2025", director:"诺瓦", desc:"近未来城市能源危机设定。"},
+    {title:"玻璃雨季节", genre:"剧情", year:"2023", director:"奥利弗", desc:"雨城疗愈系剧情片，画面干净。"},
+    {title:"钢铁回声", genre:"动作", year:"2025", director:"汉森", desc:"工业港口背景下的追捕故事。"},
+    {title:"云端邮差", genre:"动画", year:"2024", director:"索菲", desc:"空中邮局与少年成长的轻快故事。"}
+  ];
+
+  /* ---------- 工具 ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 1800);
+  }
+
+  var state = {
+    likes: {},
+    favs: {}
+  };
+
+  /* ---------- 渲染热门片单 ---------- */
+  function renderFeatured(){
+    var grid = document.getElementById("featuredGrid");
+    var html = "";
+    featured.forEach(function(m, i){
+      var likes = state.likes["f"+i] = state.likes["f"+i] || (128 + i * 37);
+      var fav = !!state.favs["f"+i];
+      html += '<article class="card">' +
+        '<div class="card-media"><img src="'+m.img+'" alt="'+m.alt+'" loading="lazy" width="800" height="450"></div>' +
+        '<div class="card-body">' +
+          '<span class="tag">'+m.tag+'</span>' +
+          '<h3>'+m.title+'</h3>' +
+          '<p>'+m.desc+'</p>' +
+          '<div class="meta-row">' +
+            '<span>'+m.year+' · '+m.genre+' · 导演 '+m.director+'</span>' +
+            '<button class="icon-btn" type="button" data-like="f'+i+'" data-active="false" aria-label="为'+m.title+'点赞">👍 <span class="like-num">'+likes+'</span></button>' +
+            '<button class="icon-btn" type="button" data-fav="f'+i+'" data-active="'+fav+'" aria-label="收藏'+m.title+'">'+(fav?"★ 已收藏":"☆ 收藏")+'</button>' +
+          '</div>' +
+        '</div></article>';
+    });
+    grid.innerHTML = html;
+  }
+
+  /* ---------- 渲染片库 ---------- */
+  var currentTag = "全部";
+  var currentKeyword = "";
+
+  function renderCatalog(){
+    var grid = document.getElementById("catalogGrid");
+    var kw = currentKeyword.trim().toLowerCase();
+    var list = catalog.filter(function(m){
+      var tagOk = (currentTag === "全部") || (m.genre === currentTag);
+      var kwOk = !kw || (m.title + m.genre + m.director + m.desc).toLowerCase().indexOf(kw) > -1;
+      return tagOk && kwOk;
+    });
+
+    var hint = document.getElementById("filterHint");
+    if(list.length === 0){
+      hint.textContent = "没有找到匹配的影片，请更换关键词或点击「全部」查看完整片库。";
+      grid.innerHTML = "";
+      return;
+    }
+    hint.textContent = "当前共匹配 " + list.length + " 部影片" + (currentTag !== "全部" ? "（类型：" + currentTag + "）" : "") + (kw ? "（关键词：" + currentKeyword.trim() + "）" : "") + "。";
+
+    var html = "";
+    list.forEach(function(m){
+      html += '<article class="card">' +
+        '<div class="card-body">' +
+          '<span class="tag">'+m.genre+'</span>' +
+          '<h3>'+m.title+'</h3>' +
+          '<p>'+m.desc+'</p>' +
+          '<div class="meta-row"><span>'+m.year+' · 导演 '+m.director+'</span></div>' +
+        '</div></article>';
+    });
+    grid.innerHTML = html;
+  }
+
+  renderFeatured();
+  renderCatalog();
+
+  /* ---------- 点赞 / 收藏 事件委托 ---------- */
+  document.addEventListener("click", function(e){
+    var likeBtn = e.target.closest("[data-like]");
+    if(likeBtn){
+      var key = likeBtn.getAttribute("data-like");
+      var numEl = likeBtn.querySelector(".like-num");
+      var on = likeBtn.getAttribute("data-active") === "true";
+      state.likes[key] = (state.likes[key] || 0) + (on ? -1 : 1);
+      likeBtn.setAttribute("data-active", on ? "false" : "true");
+      numEl.textContent = state.likes[key];
+      toast(on ? "已取消点赞" : "已点赞，感谢你的认可");
+      return;
+    }
+
+    var favBtn = e.target.closest("[data-fav]");
+    if(favBtn){
+      var fkey = favBtn.getAttribute("data-fav");
+      var fOn = favBtn.getAttribute("data-active") === "true";
+      state.favs[fkey] = !fOn;
+      favBtn.setAttribute("data-active", fOn ? "false" : "true");
+      favBtn.textContent = (!fOn) ? "★ 已收藏" : "☆ 收藏";
+      toast(!fOn ? "已加入你的观影清单" : "已从观影清单移除");
+      return;
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", "false"); });
+      chip.setAttribute("aria-pressed", "true");
+      currentTag = chip.getAttribute("data-tag");
+      renderCatalog();
+    });
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchInput = document.getElementById("movieSearch");
+  var debounceTimer = null;
+  searchInput.addEventListener("input", function(){
+    clearTimeout(debounceTimer);
+    var val = searchInput.value;
+    debounceTimer = setTimeout(function(){
+      currentKeyword = val;
+      renderCatalog();
+    }, 160);
+  });
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("mainnav");
+  navToggle.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      nav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 400){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "欧美大片在线",
+      "url": "#top",
+      "description": "欧美大片在线提供高清欧美电影在线观看与热门影片推荐，涵盖动作、科幻、悬疑、剧情、动画等类型。",
+      "inLanguage": "zh-CN",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "@id": "#brand",
+      "name": "欧美大片在线",
+      "description": "欧美大片在线是一个专注于欧美电影条目整理与片单推荐的观影内容品牌，每周更新热门片单与影讯速递。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "片单多久更新一次？",
+          "acceptedAnswer": {"@type": "Answer", "text": "热门片单与影讯速递按周更新，重点片源会随档期变化调整排序。"}
+        },
+        {
+          "@type": "Question",
+          "name": "搜索框支持哪些关键词？",
+          "acceptedAnswer": {"@type": "Answer", "text": "支持片名、导演名与类型标签的中英文关键词，输入即过滤。"}
+        },
+        {
+          "@type": "Question",
+          "name": "点赞与收藏状态会保存吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "点赞数与收藏状态为页面内交互演示，刷新后恢复初始状态。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
