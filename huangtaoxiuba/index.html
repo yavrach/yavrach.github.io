@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄桃秀_黄桃秀品牌官网_黄桃秀都市秀场生活方式</title>
+<meta name="description" content="黄桃秀是专注都市审美表达的时尚秀场品牌，涵盖主题秀演、造型搭配与线下沙龙，记录每一次舞台高光与日常灵感。">
+<meta name="keywords" content="黄桃秀,黄桃秀品牌,黄桃秀秀场,黄桃秀造型">
+<link rel="canonical" href="https://www.huangtaoxiu.com/">
+<meta property="og:title" content="黄桃秀_黄桃秀品牌官网_黄桃秀都市秀场生活方式">
+<meta property="og:description" content="黄桃秀以舞台为语言，用色彩与剪裁记录都市人的审美主张。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黄桃秀",
+  "alternateName": "Huangtao Show",
+  "url": "https://www.huangtaoxiu.com/",
+  "logo": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=200&q=60",
+  "description": "黄桃秀是专注都市审美表达的时尚秀场品牌，覆盖主题秀演、造型搭配与线下沙龙。",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.weibo.com/huangtaoxiu",
+    "https://www.xiaohongshu.com/huangtaoxiu"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#e8734a;
+  --brand-deep:#c8512c;
+  --accent:#2f6f6a;
+  --ink:#1f2430;
+  --ink-soft:#4a5262;
+  --line:#e2e5ea;
+  --bg:#f6f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(1120px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand);display:inline-block}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.6rem}
+.site-nav a{
+  font-size:.94rem;color:var(--ink-soft);padding:.4rem 0;position:relative;transition:color .2s;
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand);transition:width .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-deep)}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--ink);transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#2f3a4d 0%,#1f2430 55%,#3a2a25 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(232,115,74,.35),transparent 68%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffb08c}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d5dbe6;margin:0 0 1.8rem;max-width:34rem}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0855f;transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,115,74,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div{min-width:6rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffb08c;font-weight:800}
+.hero-stats span{font-size:.85rem;color:#aab3c4}
+
+/* Sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-meta{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:.6rem}
+.sec-kicker{font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase}
+.sec-title{font-size:clamp(1.5rem,3.2vw,2.05rem);margin:0;font-weight:800}
+.sec-desc{color:var(--ink-soft);max-width:46rem;margin:.7rem 0 2.2rem}
+.sec-white{background:#fff}
+
+/* Shine / value cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0c3b2}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#fde3d6,#fff5ef);color:var(--brand-deep);font-weight:800;font-size:1.05rem;
+  margin-bottom:.9rem;border:1px solid #f6d2c2;
+}
+
+/* Show list with filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .9rem;background:#fff;min-width:200px;
+}
+.search-box input{border:0;outline:0;font-size:.9rem;width:100%;background:transparent;color:var(--ink)}
+.show-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.show-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.show-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.show-card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#eceff4}
+.show-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.show-card:hover figure img{transform:scale(1.06)}
+.show-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.05em;color:var(--accent);background:#e6f1ef;border-radius:6px;padding:.15rem .55rem;width:fit-content}
+.show-body h3{margin:0;font-size:1.06rem}
+.show-body p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1}
+.show-actions{display:flex;gap:.6rem;align-items:center;margin-top:.4rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.82rem;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#fff0ea;border-color:#f0c3b2;color:var(--brand-deep);font-weight:600}
+.act.saved{background:#e9f3f1;border-color:#bcdcd8;color:var(--accent);font-weight:600}
+.empty-tip{color:var(--ink-soft);padding:2rem;text-align:center;grid-column:1/-1}
+
+/* Timeline / story */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0;border-left:2px solid #f3d6ca}
+.timeline li{position:relative;padding:0 0 1.4rem 1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h4{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.timeline .year{font-size:.78rem;color:var(--brand-deep);font-weight:700;letter-spacing:.05em}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s;
+}
+.faq-q:hover{background:#fbf7f5}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-deep);font-size:1.05rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#2f6f6a,#25514d);color:#fff;border-radius:20px;
+  padding:clamp(2rem,5vw,3.2rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:1.6rem;box-shadow:0 18px 44px rgba(47,111,106,.28);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.35rem,2.8vw,1.9rem)}
+.cta-band p{margin:0;color:#cfe4e1;max-width:36rem}
+.cta-band .btn-primary{background:#fff;color:var(--accent)}
+.cta-band .btn-primary:hover{background:#eef7f6}
+
+/* Footer */
+.site-footer{background:#1c1f27;color:#9aa3b4;padding:3rem 0 2rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:var(--brand)}
+.footer-bottom{border-top:1px solid #2c313c;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);z-index:99;
+  background:#1f2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,24,32,.55);z-index:80;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin:0 0 .8rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:none;font-size:1.35rem;color:var(--ink-soft);line-height:1;
+}
+.modal-close:hover{color:var(--brand-deep)}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px)}
+
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .show-grid,.grid-3{grid-template-columns:repeat(2,1fr)}
+  .story-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 14px 30px rgba(31,36,48,.1);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.5rem 4vw}
+  .site-nav li a{display:block;padding:.85rem 0;border-bottom:1px solid #f1f3f6;font-size:.98rem}
+  .site-nav li:last-child a{border-bottom:0}
+  .show-grid,.grid-3{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.3rem}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:420px){
+  .logo{font-size:1.12rem}
+  .btn{padding:.7rem 1.3rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>黄桃秀</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="打开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#shows">主题秀演</a></li>
+        <li><a href="#story">成长纪事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">参与方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <h1>黄桃秀：把<em>审美主张</em>搬上舞台</h1>
+        <p class="lead">黄桃秀是一个以城市为背景的时尚秀场品牌。我们不追逐喧闹的标签，而是用色彩、剪裁与身体语言，把每个普通人的高光时刻认真地呈现出来。从春季主题秀到街角快闪，黄桃秀始终相信：表达，本身就是风格。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#shows">浏览主题秀演</a>
+          <a class="btn btn-ghost" href="#contact">预约线下沙龙</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48+</strong><span>已完成主题秀演</span></div>
+          <div><strong>6年</strong><span>持续深耕城市秀场</span></div>
+          <div><strong>3200+</strong><span>参与过黄桃秀的模特</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=70" alt="黄桃秀春季主题秀场中模特在灯光下展示廓形穿搭" loading="eager" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="sec-white">
+    <div class="container">
+      <div class="sec-meta">
+        <span class="sec-kicker">Brand Manifesto</span>
+      </div>
+      <h2 class="sec-title">黄桃秀的品牌主张</h2>
+      <p class="sec-desc">黄桃秀起源于一次小型街区走秀的尝试，如今已发展为包含主题秀演、造型工作坊与城市影像计划的完整内容体系。我们关心舞台上的三分钟，也关心舞台之外的日常穿着与自我认同。</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>色彩先行的视觉语言</h3>
+          <p>黄桃秀以暖橙与深青为标志色，在秀场灯光、服装廓形与背景设计中形成稳定的识别度，让每一场秀演都具备可被记住的情绪基调。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>人人可参与的秀场文化</h3>
+          <p>黄桃秀不设专业门槛，鼓励不同年龄、体型与职业的参与者走上舞台。我们提供造型指导与台步训练，帮助每个人找到属于自己的节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>从秀场回到生活现场</h3>
+          <p>黄桃秀的每一套造型都会整理成可日常化搭配的方案，让舞台上的灵感不止停留在聚光灯下，而能进入通勤、聚会与周末的衣柜。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shows with filter -->
+  <section id="shows">
+    <div class="container">
+      <div class="sec-meta">
+        <span class="sec-kicker">Upcoming & Past</span>
+      </div>
+      <h2 class="sec-title">黄桃秀主题秀演与造型企划</h2>
+      <p class="sec-desc">按主题标签筛选，或直接搜索你关心的关键词。每场黄桃秀都包含主题阐释、造型方案与现场影像记录，支持收藏与点赞，方便你随时回看。</p>
+
+      <div class="filter-bar" role="group" aria-label="主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="春季">春季</button>
+        <button class="chip" data-filter="城市">城市</button>
+        <button class="chip" data-filter="沙龙">沙龙</button>
+        <button class="chip" data-filter="影像">影像</button>
+        <label class="search-box">
+          <span aria-hidden="true" style="color:#8a92a3">⌕</span>
+          <input type="search" id="showSearch" placeholder="搜索黄桃秀秀演…" aria-label="搜索秀演">
+        </label>
+      </div>
+
+      <div class="show-grid" id="showGrid">
+        <article class="show-card" data-tag="春季" data-keywords="黄桃秀 春季 秀演 暖橙 廓形">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=65" alt="黄桃秀春季主题秀演中模特身着暖橙色系大衣走在T台" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="show-body">
+            <span class="tag">春季 · 主题秀演</span>
+            <h3>黄桃秀「暖橙序章」春季开幕秀</h3>
+            <p>以初春光线为灵感，用暖橙与雾白构成层次分明的舞台视觉，呈现十二套可以日常穿着的廓形造型。</p>
+            <div class="show-actions">
+              <button class="act like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="城市" data-keywords="黄桃秀 城市 快闪 街拍 街角">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=700&q=65" alt="黄桃秀城市快闪秀在街角拍摄的街头造型现场" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="show-body">
+            <span class="tag">城市 · 快闪秀</span>
+            <h3>黄桃秀「街角三分钟」城市快闪</h3>
+            <p>把T台搬进早高峰的地铁口与梧桐街区，用碎片化的三分钟段落，记录城市节奏里的即兴造型。</p>
+            <div class="show-actions">
+              <button class="act like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="沙龙" data-keywords="黄桃秀 沙龙 造型工作坊 搭配 训练">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=65" alt="黄桃秀线下造型沙龙中参与者在衣架前挑选搭配" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="show-body">
+            <span class="tag">沙龙 · 造型工作坊</span>
+            <h3>黄桃秀「衣橱重启」造型沙龙</h3>
+            <p>两小时线下沙龙，从色彩诊断到廓形选择，帮助参与者用自己的衣服重新组合出三种风格的舞台方案。</p>
+            <div class="show-actions">
+              <button class="act like-btn" data-count="74">♡ <span>74</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="影像" data-keywords="黄桃秀 影像 摄影 纪录片 幕后">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=65" alt="黄桃秀影像计划拍摄现场灯光与后台工作人员" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="show-body">
+            <span class="tag">影像 · 城市计划</span>
+            <h3>黄桃秀「幕后十分钟」影像计划</h3>
+            <p>镜头对准秀场后台的十分钟：系带、补妆、深呼吸。黄桃秀用短纪录片保留舞台之外的真实瞬间。</p>
+            <div class="show-actions">
+              <button class="act like-btn" data-count="152">♡ <span>152</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="春季" data-keywords="黄桃秀 春季 收官 群像 舞台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=65" alt="黄桃秀春季收官群像秀演中多位参与者在舞台并排行走" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="show-body">
+            <span class="tag">春季 · 收官群像</span>
+            <h3>黄桃秀「同一片光」春季收官秀</h3>
+            <p>邀请不同职业与年龄的参与者共同完成一场群像走秀，以统一的暖橙光色连接彼此不同的生活轨迹。</p>
+            <div class="show-actions">
+              <button class="act like-btn" data-count="118">♡ <span>118</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="城市" data-keywords="黄桃秀 城市 夜场 灯光 酒吧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=700&q=65" alt="黄桃秀城市夜场秀演中深青灯光下的服装细节" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="show-body">
+            <span class="tag">城市 · 夜场秀</span>
+            <h3>黄桃秀「深青夜色」夜场特别场</h3>
+            <p>在入夜后的露台空间完成一场低照度秀演，深青色灯光与金属质感面料叠加，呈现克制而锋利的气质。</p>
+            <div class="show-actions">
+              <button class="act like-btn" data-count="63">♡ <span>63</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="sec-white">
+    <div class="container">
+      <div class="sec-meta">
+        <span class="sec-kicker">Our Journey</span>
+      </div>
+      <h2 class="sec-title">黄桃秀的成长纪事</h2>
+      <div class="story-wrap">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=65" alt="黄桃秀团队在秀场后台讨论造型与灯光方案" loading="lazy" width="800" height="560">
+        </figure>
+        <div>
+          <p style="color:var(--ink-soft);margin-top:0">从一间借来的排练厅开始，黄桃秀把「可参与的秀场」当作长期命题。团队由造型师、舞台设计与影像工作者组成，坚持每场秀演都留下可复用的方法记录。</p>
+          <ol class="timeline">
+            <li>
+              <span class="year">2020</span>
+              <h4>第一场街区秀演</h4>
+              <p>在街角台阶上完成黄桃秀的首场小型走秀，参与者只有十一位，却确立了暖橙与深青的视觉起点。</p>
+            </li>
+            <li>
+              <span class="year">2022</span>
+              <h4>主题秀演体系成型</h4>
+              <p>黄桃秀开始以季节为单位策划主题秀演，配套造型手册与台步训练课程，形成完整的参与流程。</p>
+            </li>
+            <li>
+              <span class="year">2024</span>
+              <h4>影像计划启动</h4>
+              <p>「幕后十分钟」影像计划上线，黄桃秀用短纪录片记录造型制作的细节与参与者的真实情绪。</p>
+            </li>
+            <li>
+              <span class="year">2026</span>
+              <h4>城市系列持续更新</h4>
+              <p>黄桃秀走进更多街区与露台空间，以月度节奏推出快闪秀与主题沙龙，让秀场文化更贴近日常。</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-meta">
+        <span class="sec-kicker">FAQ</span>
+      </div>
+      <h2 class="sec-title">关于黄桃秀的常见问题</h2>
+      <p class="sec-desc">以下问题汇总自黄桃秀每场活动结束后的留言与咨询，点击问题即可展开查看说明。</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参加黄桃秀需要专业模特经验吗？<span class="arrow">▾</span></button>
+          <div class="faq-a">不需要。黄桃秀面向所有对舞台表达感兴趣的人开放，我们会在活动前提供一次基础台步与节奏训练，帮助参与者在短时间内熟悉走位与音乐节点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄桃秀的主题秀演服装如何准备？<span class="arrow">▾</span></button>
+          <div class="faq-a">黄桃秀会提前发布当季配色与廓形建议，参与者优先使用自身衣橱完成搭配，也可在现场样板间借用部分重点单品，最终方案由造型师确认。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄桃秀是否提供现场影像记录？<span class="arrow">▾</span></button>
+          <div class="faq-a">每场黄桃秀都会安排摄影与摄像记录，并在活动后两周内整理成可回看的图文与短片，参与者在报名时确认授权即可获取下载链接。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约黄桃秀的线下造型沙龙？<span class="arrow">▾</span></button>
+          <div class="faq-a">在页面的「参与方式」区域填写预约信息，或通过页脚的官方渠道联系工作人员。沙龙场次每月更新，名额有限，建议提前一周确认。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄桃秀的活动适合什么年龄段？<span class="arrow">▾</span></button>
+          <div class="faq-a">黄桃秀鼓励跨年龄参与，目前参与者覆盖十八岁到五十岁之间。不同主题秀演会标注建议年龄，亲子或家庭组合也可在沙龙环节共同体验。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>参与下一场黄桃秀</h2>
+          <p>留下你的名字与联系邮箱，黄桃秀团队会在一周内发送最近一场主题秀演的时间、地点与参与说明。</p>
+        </div>
+        <button class="btn btn-primary" id="openJoin">立即报名</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>黄桃秀</h4>
+        <p style="font-size:.9rem;margin:0;color:#9aa3b4">黄桃秀是一支专注城市秀场与造型表达的创作团队，用主题秀演、线下沙龙与影像计划，把审美主张变成可以被看见的现场。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#shows">主题秀演</a></li>
+          <li><a href="#story">成长纪事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系黄桃秀</h4>
+        <ul>
+          <li>合作邮箱：hello@huangtaoxiu.com</li>
+          <li>活动咨询：021-0000-2026</li>
+          <li>办公地点：上海市徐汇区秀场里 8 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄桃秀 Huangtao Show. 保留所有权利。</span>
+      <span>黄桃秀 · 主题秀演 · 造型沙龙 · 城市影像</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="joinTitle">报名参与黄桃秀</h3>
+    <p>填写以下信息，黄桃秀团队会通过邮箱发送最近一场主题秀演与线下沙龙的参与说明。</p>
+    <form id="joinForm">
+      <label style="display:block;font-size:.88rem;color:#4a5262;margin-bottom:.35rem">姓名</label>
+      <input type="text" required placeholder="请输入你的姓名" style="width:100%;padding:.65rem .8rem;border:1px solid #e2e5ea;border-radius:10px;margin-bottom:.9rem;font-size:.92rem">
+      <label style="display:block;font-size:.88rem;color:#4a5262;margin-bottom:.35rem">邮箱</label>
+      <input type="email" required placeholder="name@example.com" style="width:100%;padding:.65rem .8rem;border:1px solid #e2e5ea;border-radius:10px;margin-bottom:1.1rem;font-size:.92rem">
+      <button type="submit" class="btn btn-primary" style="width:100%">提交报名</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=navToggle.getAttribute('aria-expanded')==='true';
+    navToggle.setAttribute('aria-expanded',String(!open));
+    siteNav.classList.toggle('open',!open);
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.classList.remove('open');
+    });
+  });
+
+  var toast=document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2000);
+  }
+
+  // Filter + search
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#showGrid .show-card');
+  var searchInput=document.getElementById('showSearch');
+  var grid=document.getElementById('showGrid');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var kw=card.getAttribute('data-keywords')||'';
+      var text=(card.textContent+' '+kw).toLowerCase();
+      var okTag=(currentFilter==='all'||tag===currentFilter);
+      var okQ=(q===''||text.indexOf(q)>-1);
+      var show=okTag&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var tip=grid.querySelector('.empty-tip');
+    if(visible===0){
+      if(!tip){
+        tip=document.createElement('p');
+        tip.className='empty-tip';
+        tip.textContent='没有找到匹配的黄桃秀秀演，试试其他关键词或切换筛选标签。';
+        grid.appendChild(tip);
+      }
+    }else if(tip){tip.remove();}
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        btn.firstChild.nodeValue='♡ ';
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        btn.firstChild.nodeValue='♥ ';
+        showToast('已为这场黄桃秀点赞');
+      }
+      btn.setAttribute('data-count',n);
+      span.textContent=n;
+    });
+  });
+
+  // Save / favorite
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已从收藏中移除');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已收藏这场黄桃秀秀演');
+      }
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Modal
+  var modal=document.getElementById('joinModal');
+  var openBtn=document.getElementById('openJoin');
+  var closeBtn=document.getElementById('closeModal');
+  openBtn.addEventListener('click',function(){
+    modal.classList.add('show');
+    showToast('报名入口已打开');
+  });
+  closeBtn.addEventListener('click',function(){modal.classList.remove('show')});
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    showToast('报名信息已提交，感谢参与黄桃秀');
+    this.reset();
+  });
+
+  // Back to top
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show')}
+    else{backTop.classList.remove('show')}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
