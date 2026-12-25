@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>果冻小姐拿菊花写字_果冻花艺手写字体验_秋日菊花书法工坊</title>
+<meta name="description" content="果冻小姐拿菊花写字，用真实菊花蘸墨书写秋日心意的国风手写体验，涵盖花材挑选、笔墨技巧、作品养护与预约课程。">
+<meta name="keywords" content="果冻小姐拿菊花写字,菊花书法,花艺手写,秋日手作">
+<meta name="author" content="果冻小姐">
+<meta property="og:title" content="果冻小姐拿菊花写字｜秋日菊花书法工坊">
+<meta property="og:description" content="以菊花为笔，以秋光为笺，果冻小姐带你完成一场温柔的手写体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c9603a;
+  --brand-deep:#9d4126;
+  --brand-soft:#f4ddd1;
+  --accent:#7d9a6a;
+  --ink:#22303c;
+  --ink-soft:#55636f;
+  --line:#e6dfd8;
+  --bg:#fbf8f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,48,60,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.72em 1.6em;border-radius:999px;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);
+  font-weight:600;cursor:pointer;transition:.25s;
+}
+.btn:hover{background:var(--brand-deep);border-color:var(--brand-deep);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(251,248,245,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep)}
+.logo span{color:var(--ink);font-weight:600;font-size:.72rem;display:block;letter-spacing:2px}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.94rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--brand)}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(115deg,#fdf3ea 0%,#f6e7dc 46%,#ece8d8 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.8rem,6vw,4.6rem);
+}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-deep)}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34rem}
+.hero-goal{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-goal li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35em 1em;font-size:.86rem;color:var(--ink-soft);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/4.4;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;border-radius:14px;
+  padding:.7rem 1.1rem;box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-soft);
+  border-left:4px solid var(--brand);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1rem}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2.4px;color:var(--accent);
+  font-weight:700;margin-bottom:.6rem;
+}
+.sec-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);font-weight:800}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.story-grid img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.quote{
+  border-left:4px solid var(--brand);padding:.4rem 0 .4rem 1.1rem;
+  color:var(--ink-soft);font-style:italic;margin:1.2rem 0 0;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;list-style:none;margin:0;padding:0}
+.steps li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem;transition:.25s;position:relative;
+}
+.steps li:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.steps .num{
+  font-size:1.7rem;font-weight:800;color:var(--brand-soft);display:block;line-height:1;margin-bottom:.5rem;
+}
+.steps h3{font-size:1.02rem;margin-bottom:.4rem}
+.steps p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* gallery filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4em 1.1em;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/11;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:1.02rem;margin-bottom:.4rem}
+.card p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card .tag{font-size:.74rem;color:var(--accent);font-weight:700;letter-spacing:1px;display:block;margin-bottom:.35rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:.32em .85em;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.mini.saved{background:#e7f0e2;border-color:var(--accent);color:#4d6a41;font-weight:700}
+.mini:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* tips */
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.tip{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  background:#fff;border-left:4px solid var(--accent);
+}
+.tip h3{font-size:1rem}
+.tip p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:.2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* join */
+.join-card{
+  background:linear-gradient(120deg,#fdf1e8,#f1eee0);border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.join-card h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.join-card p{color:var(--ink-soft)}
+.join-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.count{font-size:.86rem;color:var(--brand-deep);font-weight:700;margin-top:.8rem}
+
+/* footer */
+footer.site{background:var(--ink);color:#c9d3db;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site p,footer.site li{font-size:.88rem;color:#a9b6c1}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem}
+footer.site a:hover{color:#fff}
+.copy{font-size:.82rem;color:#8494a1;padding-top:1.1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr 1fr;gap:1.8rem}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .tips{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 4vw 1.2rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .story-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .join-card{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  .tips{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .hero-badge{left:.6rem;bottom:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">果冻小姐<span>JELLY FLORAL STUDIO</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#steps">书写步骤</a></li>
+        <li><a href="#works">作品陈列</a></li>
+        <li><a href="#tips">养护要点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>果冻小姐拿菊花写字，<br>把<em>秋天</em>写进一张纸里</h1>
+        <p class="lead">把菊花的花瓣当作笔尖，蘸取一点点墨色，在宣纸上落下一种介于书写与绘画之间的痕迹。果冻小姐坚持“低门槛、高质感”的手作理念，让每一位零基础的参与者，都能在两小时内带走一幅属于自己的秋日卡片。</p>
+        <ul class="hero-goal">
+          <li>零基础可上手</li>
+          <li>全真花材</li>
+          <li>小班制 8 人</li>
+          <li>成品当日带走</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#join">预约一场体验</a>
+          <a class="btn btn-ghost" href="#works">先看看作品</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=900&q=70" alt="果冻小姐用菊花花瓣蘸墨在宣纸上书写秋日文字">
+        <div class="hero-badge">
+          <strong>2026 秋季新体验</strong>
+          花材、墨料、纸张由工作室统一提供
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">BRAND STORY</span>
+        <h2>为什么是“拿菊花写字”</h2>
+        <p>一次落笔实验，最后变成了一门被反复预约的手作课。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <p>果冻小姐原本做花艺师，常年在花材市场里挑选当季的菊花。某个清晨，她发现一朵雏菊的花瓣边缘沾了泥水，在水泥地上拖出一道细长的痕迹，走势与毛笔的飞白十分接近。于是她把菊花带回工作台，试着用花梗代替笔杆，用花瓣代替笔头。</p>
+          <p>菊花花瓣质地轻薄、边缘不规则，落纸时几乎不吸墨，线条断断续续，反而保留了一种松弛的呼吸感。经过反复调整花材的含水量与墨的配比，这套书写方式逐渐稳定下来，成为工作室里最受欢迎的体验项目。</p>
+          <p>果冻小姐拿菊花写字的核心并不在“像不像书法”，而在于让参与者重新感知花材与纸面之间的摩擦。写完的字或许算不上工整，却带有花本身的形状与香气，这正是其他书写工具无法替代的部分。</p>
+          <blockquote class="quote">“不必写完一整个句子，两个字就足够。重点是落笔那一刻，你确实在认真地对待这朵花。”</blockquote>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="花艺工作台上摆放的秋季菊花与墨碟、宣纸">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">HOW IT WORKS</span>
+        <h2>四个步骤，完成一幅菊花手写作品</h2>
+        <p>第一次参与也无需准备任何材料，整体时长约九十分钟。</p>
+      </div>
+      <ol class="steps">
+        <li><span class="num">01</span><h3>选花与修剪</h3><p>学员从当日供应的菊花中挑一朵，去掉外层浮叶，保留完整花瓣，修剪花梗至顺手长度。</p></li>
+        <li><span class="num">02</span><h3>调墨与试写</h3><p>在试纸上测试墨的浓淡，找到既清楚又不洇开的程度，确认花瓣与纸面的接触角度。</p></li>
+        <li><span class="num">03</span><h3>起笔成字</h3><p>先写主体字形，再用两三笔点染作为衬底。工作室提供题字内容参考，也可以自定。</p></li>
+        <li><span class="num">04</span><h3>落款与装裱</h3><p>写上日期与落款，盖上朱红印章，吹干后装入牛皮纸袋或直接配框带走。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">GALLERY</span>
+        <h2>学员与工作室作品陈列</h2>
+        <p>点击标签筛选想看的花材类型，也可以为喜欢的作品点赞或收藏。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="白菊">白菊</button>
+        <button class="chip" data-filter="黄菊">黄菊</button>
+        <button class="chip" data-filter="紫菊">紫菊</button>
+        <button class="chip" data-filter="贺卡">贺卡</button>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <article class="card" data-tags="白菊 贺卡">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="白菊花瓣写出的“秋安”二字贺卡">
+          <div class="card-body">
+            <span class="tag">白菊 · 贺卡</span>
+            <h3>秋安二字</h3>
+            <p>白菊花瓣面积小，适合写细节较多的字形，收笔处自然断墨，呈现清爽质感。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="26">♡ <span class="n">26</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="黄菊 贺卡">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="黄菊花瓣蘸墨写出的暖色系祝福卡片">
+          <div class="card-body">
+            <span class="tag">黄菊 · 贺卡</span>
+            <h3>长乐未央</h3>
+            <p>黄菊吸附墨色较慢，字迹边缘偏柔和，适合搭配暖色调卡纸，视觉效果温润。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="41">♡ <span class="n">41</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="紫菊">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=70" alt="紫色菊花在深色纸面上留下的书写痕迹">
+          <div class="card-body">
+            <span class="tag">紫菊 · 小品</span>
+            <h3>墨色小品</h3>
+            <p>深色纸配浅墨，紫菊的花瓣轮廓清晰，短句书写时节奏感更强，适合悬于书桌旁。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="18">♡ <span class="n">18</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="白菊 紫菊 贺卡">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="双色菊花拼写的一幅小楷作品">
+          <div class="card-body">
+            <span class="tag">双色 · 拼写</span>
+            <h3>双花合写</h3>
+            <p>白菊写主体、紫菊作点缀，同一张纸上的层次更明显，是进阶学员常选的做法。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="33">♡ <span class="n">33</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="黄菊">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="黄色菊花笔迹书写的秋日短句条幅">
+          <div class="card-body">
+            <span class="tag">黄菊 · 条幅</span>
+            <h3>短句条幅</h3>
+            <p>窄幅条纸上纵向书写，黄菊圆润的花瓣恰好形成饱满的起笔，整体节奏匀净。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="22">♡ <span class="n">22</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="白菊 贺卡">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="白菊书写的空白处留有花瓣痕迹的作品">
+          <div class="card-body">
+            <span class="tag">白菊 · 留白</span>
+            <h3>留白之美</h3>
+            <p>刻意只写一角，其余留白，花瓣偶然落下的浅色印记成为画面的一部分。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="29">♡ <span class="n">29</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CARE NOTES</span>
+        <h2>写完之后的养护与保存要点</h2>
+        <p>菊花手写作品并不脆弱，但有几处细节值得留意。</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <h3>彻底阴干</h3>
+          <p>完成后请平放阴干四小时以上，避免阳光直射。墨未干透时装袋容易粘在袋壁上，形成难以修复的印子。</p>
+        </div>
+        <div class="tip">
+          <h3>避开潮湿墙面</h3>
+          <p>如需装框悬挂，建议选择相对干燥的墙面。花材本身含天然水分，长期贴近潮湿处可能让纸面产生轻微起伏。</p>
+        </div>
+        <div class="tip">
+          <h3>小心触摸字迹</h3>
+          <p>菊花书写的线条附着力弱于毛笔，拿取时尽量捏住纸边，不要直接触碰墨迹，可延长保存时间。</p>
+        </div>
+        <div class="tip">
+          <h3>远离明火</h3>
+          <p>干花材质遇明火易引燃，请勿将作品摆放在烛台或暖炉附近，也不建议贴于高温电器背面。</p>
+        </div>
+        <div class="tip">
+          <h3>翻拍留档</h3>
+          <p>建议在完成当天于散射自然光下翻拍一张，既留作记录，也方便日后对照字迹的变化。</p>
+        </div>
+        <div class="tip">
+          <h3>花材可复用</h3>
+          <p>写过的花瓣清洗干净、晾干后仍可压制成书签使用，果冻小姐会为每位学员准备一小盒干花带走。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于菊花手写的常见问答</h2>
+        <p>展开你想了解的条目，其余疑问可在预约时一并提出。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">完全不会写字，能参加吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。这个体验不考察书法功底，工作室准备了多种简单字形作为参考，从三笔以内的字开始练起，现场老师会一对一调整手势。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么一定要用真正的菊花？<span class="sign">+</span></button>
+          <div class="faq-a"><p>菊花的花瓣形状与含水量决定了笔触的独特性。人工花材虽然更稳定，但缺少自然的断墨与花瓣纹理，写出来的痕迹会显得呆板。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">需要自己带材料吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>无需准备。花材、墨料、宣纸、印章与包装均由工作室统一提供。若想使用特别的花材或自有纸张，可在预约时提前说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">作品能保存多久？<span class="sign">+</span></button>
+          <div class="faq-a"><p>在干燥避光的环境下，多数作品可保存数年。菊花墨迹本身较浅，属于这种手法的固有特点，时间推移会略微变淡，但不影响其质感与辨识度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以带孩子一起参加吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>欢迎七岁以上的孩子参与，需家长陪同。考虑到墨料较难清洗，建议穿着便于活动的深色衣物，工作室也会提供围裙。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="join-card">
+        <div>
+          <h2>预约一场菊花手写体验</h2>
+          <p>每周二、四、六开放三个时段，每场限八人。报名后工作人员会在一个工作日内与你确认花材与题字偏好，届时即可走进果冻小姐的工作台，完成属于自己的一幅秋日小品。</p>
+          <div class="join-actions">
+            <a class="btn" href="#join" id="bookBtn">立即预约</a>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+          </div>
+          <p class="count" id="bookCount">已有 128 位朋友完成体验，本周剩余名额 5 个</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="果冻小姐手写体验课上整齐摆放的菊花与墨碟" style="border-radius:16px;box-shadow:var(--shadow)">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>果冻小姐拿菊花写字</h3>
+        <p>以真实菊花为笔的国风手写体验工作室，专注秋日花材与纸墨之间的细腻互动，年接待体验者逾千人。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#steps">书写步骤</a></li>
+          <li><a href="#works">作品陈列</a></li>
+          <li><a href="#tips">养护要点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>预约咨询：工作日 10:00–19:00</li>
+          <li>工作室地址：城中区花艺巷 18 号</li>
+          <li>邮箱：hello@jellyfloral.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 果冻小姐手作工作室 · 果冻小姐拿菊花写字</span>
+      <span>保留所有权利</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"果冻小姐拿菊花写字",
+  "description":"以真实菊花为笔、宣纸为笺的秋日手写体验工作室，提供花材、墨料与成品装裱服务。",
+  "url":"https://www.jellyfloral.example/",
+  "logo":"https://www.jellyfloral.example/logo.png",
+  "sameAs":["https://www.jellyfloral.example/about"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"预约咨询",
+    "email":"hello@jellyfloral.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 */
+  var filters=document.getElementById('filters');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#gallery .card'));
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    filters.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    var f=btn.getAttribute('data-filter');
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags');
+      var show=(f==='all'||tags.indexOf(f)>-1);
+      card.style.display=show?'':'none';
+    });
+    showToast('已筛选：'+(f==='all'?'全部作品':f));
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var cur=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.setAttribute('data-count',cur-1);
+        n.textContent=cur-1;
+      }else{
+        btn.classList.add('liked');
+        btn.setAttribute('data-count',cur+1);
+        n.textContent=cur+1;
+        showToast('已为这幅作品点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入你的收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 预约按钮 */
+  var bookBtn=document.getElementById('bookBtn');
+  var bookCount=document.getElementById('bookCount');
+  var booked=128;
+  bookBtn.addEventListener('click',function(e){
+    e.preventDefault();
+    booked++;
+    var left=Math.max(5-(booked-128),0);
+    bookCount.textContent='已有 '+booked+' 位朋友完成体验，本周剩余名额 '+left+' 个';
+    showToast('预约意向已提交，工作人员将与你联系');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('链接已复制，欢迎分享给朋友');
+      }).catch(function(){showToast('分享链接：'+location.href);});
+    }else{
+      showToast('分享链接：'+location.href);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
